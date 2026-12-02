@@ -7,7 +7,7 @@ Made for **Progree Frontend Development Internship, Task 4**.
 
 ## Live Demo
 
-- Live site (Netlify): [Paste your Netlify link here]
+- Live site (Netlify): https://pro-gym-admin.netlify.app
 - Source code (GitHub): https://github.com/sohaib575/Pro-Gym-Dashboard
 
 ## Features
