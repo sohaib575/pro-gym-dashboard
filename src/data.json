@@ -1,0 +1,308 @@
+{
+  "members": [
+    {
+      "id": 1,
+      "name": "Ahmed Khan",
+      "plan": "Strength",
+      "trainer": "Bilal",
+      "joined": "2025-01-12",
+      "visits": 24,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Usman Ali",
+      "plan": "Cardio",
+      "trainer": "Hamza",
+      "joined": "2025-02-03",
+      "visits": 18,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Zain Malik",
+      "plan": "CrossFit",
+      "trainer": "Bilal",
+      "joined": "2025-02-20",
+      "visits": 10,
+      "fee": 5000,
+      "status": "Expired"
+    },
+    {
+      "id": 4,
+      "name": "Hassan Raza",
+      "plan": "Strength",
+      "trainer": "Sara",
+      "joined": "2025-03-08",
+      "visits": 26,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "name": "Ali Hamza",
+      "plan": "Cardio",
+      "trainer": "Hamza",
+      "joined": "2025-03-15",
+      "visits": 15,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "name": "Faisal Iqbal",
+      "plan": "CrossFit",
+      "trainer": "Sara",
+      "joined": "2025-04-01",
+      "visits": 8,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 7,
+      "name": "Saad Ahmed",
+      "plan": "Strength",
+      "trainer": "Bilal",
+      "joined": "2025-04-19",
+      "visits": 22,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 8,
+      "name": "Hamid Shah",
+      "plan": "Cardio",
+      "trainer": "Sara",
+      "joined": "2025-05-05",
+      "visits": 12,
+      "fee": 5000,
+      "status": "Expired"
+    },
+    {
+      "id": 9,
+      "name": "Imran Butt",
+      "plan": "CrossFit",
+      "trainer": "Hamza",
+      "joined": "2025-05-22",
+      "visits": 9,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 10,
+      "name": "Kamran Yousaf",
+      "plan": "Strength",
+      "trainer": "Sara",
+      "joined": "2025-06-10",
+      "visits": 25,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 11,
+      "name": "Danish Qureshi",
+      "plan": "Cardio",
+      "trainer": "Bilal",
+      "joined": "2025-06-28",
+      "visits": 17,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 12,
+      "name": "Rizwan Tariq",
+      "plan": "CrossFit",
+      "trainer": "Hamza",
+      "joined": "2025-07-14",
+      "visits": 6,
+      "fee": 5000,
+      "status": "Expired"
+    },
+    {
+      "id": 13,
+      "name": "Waqas Mirza",
+      "plan": "Strength",
+      "trainer": "Bilal",
+      "joined": "2025-07-30",
+      "visits": 23,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 14,
+      "name": "Adeel Hussain",
+      "plan": "Cardio",
+      "trainer": "Sara",
+      "joined": "2025-08-09",
+      "visits": 14,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 15,
+      "name": "Naveed Akhtar",
+      "plan": "CrossFit",
+      "trainer": "Bilal",
+      "joined": "2025-08-25",
+      "visits": 11,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 16,
+      "name": "Shahid Afridi",
+      "plan": "Strength",
+      "trainer": "Hamza",
+      "joined": "2025-09-12",
+      "visits": 19,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 17,
+      "name": "Talha Rehman",
+      "plan": "Cardio",
+      "trainer": "Sara",
+      "joined": "2025-09-29",
+      "visits": 27,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 18,
+      "name": "Junaid Anwar",
+      "plan": "CrossFit",
+      "trainer": "Sara",
+      "joined": "2025-10-07",
+      "visits": 7,
+      "fee": 5000,
+      "status": "Expired"
+    },
+    {
+      "id": 19,
+      "name": "Moiz Chaudhry",
+      "plan": "Strength",
+      "trainer": "Bilal",
+      "joined": "2025-10-21",
+      "visits": 16,
+      "fee": 5000,
+      "status": "Active"
+    },
+    {
+      "id": 20,
+      "name": "Owais Siddiqui",
+      "plan": "Cardio",
+      "trainer": "Hamza",
+      "joined": "2025-11-04",
+      "visits": 21,
+      "fee": 5000,
+      "status": "Active"
+    }
+  ],
+  "revenue": [
+    {
+      "month": "Jan",
+      "revenue": 5,
+      "target": 10,
+      "newMembers": 1
+    },
+    {
+      "month": "Feb",
+      "revenue": 15,
+      "target": 15,
+      "newMembers": 2
+    },
+    {
+      "month": "Mar",
+      "revenue": 25,
+      "target": 20,
+      "newMembers": 2
+    },
+    {
+      "month": "Apr",
+      "revenue": 35,
+      "target": 40,
+      "newMembers": 2
+    },
+    {
+      "month": "May",
+      "revenue": 45,
+      "target": 45,
+      "newMembers": 2
+    },
+    {
+      "month": "Jun",
+      "revenue": 50,
+      "target": 55,
+      "newMembers": 2
+    },
+    {
+      "month": "Jul",
+      "revenue": 60,
+      "target": 55,
+      "newMembers": 2
+    },
+    {
+      "month": "Aug",
+      "revenue": 70,
+      "target": 70,
+      "newMembers": 2
+    },
+    {
+      "month": "Sep",
+      "revenue": 75,
+      "target": 80,
+      "newMembers": 2
+    },
+    {
+      "month": "Oct",
+      "revenue": 85,
+      "target": 85,
+      "newMembers": 2
+    },
+    {
+      "month": "Nov",
+      "revenue": 85,
+      "target": 80,
+      "newMembers": 1
+    },
+    {
+      "month": "Dec",
+      "revenue": 80,
+      "target": 85,
+      "newMembers": 0
+    }
+  ],
+  "checkins": [
+    {
+      "day": "Mon",
+      "count": 12
+    },
+    {
+      "day": "Tue",
+      "count": 11
+    },
+    {
+      "day": "Wed",
+      "count": 12
+    },
+    {
+      "day": "Thu",
+      "count": 9
+    },
+    {
+      "day": "Fri",
+      "count": 8
+    },
+    {
+      "day": "Sat",
+      "count": 13
+    },
+    {
+      "day": "Sun",
+      "count": 5
+    }
+  ]
+}
